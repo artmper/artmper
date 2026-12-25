@@ -1,12 +1,15 @@
-<h1 align="center">👋 Привет, я Артём</h1>
-<p align="center"><strong>💻 Java Backend Developer</strong> &nbsp;·&nbsp; Moscow</p>
+<h1 align="center">👋 Hi, I'm Artem</h1>
+<p><strong>💻 Java Backend Developer</strong> &nbsp;·&nbsp; Moscow</p>
+<p>📚 I’m currently learning Multithreading in Java, Kubernetes, Apache Kafka and AI Tools</p>
+
 <p align="center">
   📫 Связь: 
   <a href="https://t.me/artmp24">Telegram: @artmp24</a> &nbsp;·&nbsp;
   <a href="mailto:art.p.dev@yandex.ru">Email: art.p.dev@yandex.ru</a>
 </p>
 
-## Projects
+
+## 🚀 Projects
 
 | Project | What I built | Code sample |
 | --- | --- | --- |
@@ -27,7 +30,7 @@
   </a>
 </p>
 
-## Tech stack
+## 🛠️ Tech stack
 
 <table align="center">
   <tr>
