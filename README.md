@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I’m Artem Perepelitsyn 👋</h1>
+<h1 align="center">Hi, I’m Artem 👋</h1>
 <p align="center"><strong>Java Backend Developer</strong> &nbsp;·&nbsp; Moscow &nbsp;·&nbsp; English B2</p>
 <p align="center">
-  <a href="https://t.me/artmp24">Telegram @artmp24</a> &nbsp;·&nbsp;
-  <a href="https://hh.ru/resume/5c9ea5fbff118de47e0039ed1f596177666470">Résumé on hh.ru</a> &nbsp;·&nbsp;
+  <a href="https://t.me/artmp24">Telegram: @artmp24</a> &nbsp;·&nbsp;
+  <a href="mailto:art.p.dev@yandex.ru">Email: art.p.dev@yandex.ru</a> &nbsp;·&nbsp;
   <a href="https://leetcode.com/u/artmper/">LeetCode</a>
 </p>
 
