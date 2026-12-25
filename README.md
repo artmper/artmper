@@ -4,7 +4,6 @@
   📫 Связь: 
   <a href="https://t.me/artmp24">Telegram: @artmp24</a> &nbsp;·&nbsp;
   <a href="mailto:art.p.dev@yandex.ru">Email: art.p.dev@yandex.ru</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/artmper/">LeetCode</a>
 </p>
 
 ## Projects
