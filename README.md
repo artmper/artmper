@@ -19,7 +19,7 @@
 | [**Difference Calculator**](https://github.com/artmper/java-project-71) | A command-line tool that compares JSON and YAML files and reports changes in three formats. | [Diff algorithm](https://github.com/artmper/java-project-71/blob/main/app/src/main/java/hexlet/code/DiffMaker.java) |
 | [**Brain Games**](https://github.com/artmper/java-project-61) | Five console games with a shared engine that runs each round and checks answers. | [Game engine](https://github.com/artmper/java-project-61/blob/main/app/src/main/java/hexlet/code/Engine.java) |
 
-## LeetCode
+## 📌 LeetCode
 
 <p align="center">
   <a href="https://leetcode.com/u/artmper/">
